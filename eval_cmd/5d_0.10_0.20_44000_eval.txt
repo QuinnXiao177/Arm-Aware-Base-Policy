@@ -1,0 +1,100 @@
+python play_multistate_DQ_teacher.py \
+ --task B1Z1PickMulti \
+ --bench_task_level Level01 \
+ --checkpoint "weight/DQ_teacher/5d_0.10_0.20_44000/teacher.pt" \
+ --roboinfo --observe_gait_commands \
+ --small_value_set_zero --rand_control --rl_device=cuda:0 --sim_device=cuda:0 --headless \
+  --low_policy_variant 3d_m_a2b \
+  --low_policy_path weight/low/5d_0.10_0.20_44000/model_44000.pt
+
+
+python play_multistate_DQ_teacher.py \
+ --task B1Z1PickMulti \
+ --bench_task_level Level02 \
+ --checkpoint "weight/DQ_teacher/5d_0.10_0.20_44000/teacher.pt" \
+ --roboinfo --observe_gait_commands \
+ --small_value_set_zero --rand_control --rl_device=cuda:0 --sim_device=cuda:0 --headless \
+  --low_policy_variant 3d_m_a2b \
+  --low_policy_path weight/low/5d_0.10_0.20_44000/model_44000.pt
+
+
+python play_multistate_DQ_teacher.py \
+ --task B1Z1PickMulti \
+ --bench_task_level Level03 \
+ --checkpoint "weight/DQ_teacher/5d_0.10_0.20_44000/teacher.pt" \
+ --roboinfo --observe_gait_commands \
+ --small_value_set_zero --rand_control --rl_device=cuda:0 --sim_device=cuda:0 --headless \
+  --low_policy_variant 3d_m_a2b \
+  --low_policy_path weight/low/5d_0.10_0.20_44000/model_44000.pt
+
+
+python play_multistate_DQ_teacher.py \
+ --task B1Z1PickMulti \
+ --bench_task_level Level04 \
+ --checkpoint "weight/DQ_teacher/5d_0.10_0.20_44000/teacher.pt" \
+ --roboinfo --observe_gait_commands \
+ --small_value_set_zero --rand_control --rl_device=cuda:0 --sim_device=cuda:0 --headless \
+  --low_policy_variant 3d_m_a2b \
+  --low_policy_path weight/low/5d_0.10_0.20_44000/model_44000.pt
+
+
+
+python play_multi_bc_deter_DQ_stu.py \
+  --task B1Z1PickMulti \
+  --bench_task_level Level01 \
+  --checkpoint=weight/DQ_stu/5d_0.10_0.20_44000/student.pt  \
+  --roboinfo \
+  --observe_gait_commands \
+  --small_value_set_zero \
+  --rand_control \
+  --rl_device=cuda:0 \
+  --sim_device=cuda:0 \
+  --headless \
+  --low_policy_variant 3d_m_a2b \
+  --low_policy_path weight/low/5d_0.10_0.20_44000/model_44000.pt
+
+
+python play_multi_bc_deter_DQ_stu.py \
+  --task B1Z1PickMulti \
+  --bench_task_level Level02 \
+  --checkpoint=weight/DQ_stu/5d_0.10_0.20_44000/student.pt  \
+  --roboinfo \
+  --observe_gait_commands \
+  --small_value_set_zero \
+  --rand_control \
+  --rl_device=cuda:0 \
+  --sim_device=cuda:0 \
+  --headless \
+  --low_policy_variant 3d_m_a2b \
+  --low_policy_path weight/low/5d_0.10_0.20_44000/model_44000.pt
+
+
+
+python play_multi_bc_deter_DQ_stu.py \
+  --task B1Z1PickMulti \
+  --bench_task_level Level03 \
+  --checkpoint=weight/DQ_stu/5d_0.10_0.20_44000/student.pt  \
+  --roboinfo \
+  --observe_gait_commands \
+  --small_value_set_zero \
+  --rand_control \
+  --rl_device=cuda:0 \
+  --sim_device=cuda:0 \
+  --headless \
+  --low_policy_variant 3d_m_a2b \
+  --low_policy_path weight/low/5d_0.10_0.20_44000/model_44000.pt
+
+
+python play_multi_bc_deter_DQ_stu.py \
+  --task B1Z1PickMulti \
+  --bench_task_level Level04 \
+  --checkpoint=weight/DQ_stu/5d_0.10_0.20_44000/student.pt  \
+  --roboinfo \
+  --observe_gait_commands \
+  --small_value_set_zero \
+  --rand_control \
+  --rl_device=cuda:0 \
+  --sim_device=cuda:0 \
+  --headless \
+  --low_policy_variant 3d_m_a2b \
+  --low_policy_path weight/low/5d_0.10_0.20_44000/model_44000.pt
